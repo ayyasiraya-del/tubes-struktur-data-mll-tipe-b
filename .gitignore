@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# Office lock / temporary files
+~$*
+
+# Dokumen laporan & arsip zip (tidak ikut repo — repo hanya berisi kode)
+*.docx
+*.pdf
+Archive.zip
+
+# Compiled binary & object files
+Archive/app
+*.o
+*.out
+a.out
